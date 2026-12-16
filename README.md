@@ -31,9 +31,11 @@ status:      Available
 
 ## 🎓 Journey
 
-- 🚀 **2025 – 2028**: State Engineering degree in Software Engineering and Computer Systems Integration (ILISI), FST Mohammedia *(in progress)*
-- 🎓 **2023 – 2025**: DEUST in Mathematics, Computer Science and Physics (MIP), FST Beni Mellal
-- 💼 **Summer 2026**: Software Engineering Intern at US2I, multi-vendor real-time marketplace
+<div align="center">
+
+<img src="./journey.svg" alt="Journey: DEUST in MIP, State Engineering Degree at ILISI, Meta certifications, internship at US2I" width="100%" />
+
+</div>
 
 ---
 
