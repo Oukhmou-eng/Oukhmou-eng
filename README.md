@@ -1,82 +1,100 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Marouane%20Oukhmou&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Élève%20ingénieur%20en%20Génie%20Logiciel%20%C2%B7%20Développeur%20Full-Stack&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f1020,50:4c1d95,100:be185d&height=260&section=header&text=Marouane%20Oukhmou&fontSize=56&fontColor=ffffff&fontAlignY=42&desc=Élève%20ingénieur%20en%20Génie%20Logiciel%20%C2%B7%20Développeur%20Full-Stack&descSize=18&descAlignY=64&animation=fadeIn" width="100%" />
 
-<a href="https://github.com/Oukhmou-eng"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=560&lines=Bienvenue+sur+mon+profil+%F0%9F%91%8B;D%C3%A9veloppeur+Full-Stack+%7C+React+%C2%B7+NestJS+%C2%B7+Angular;Passionn%C3%A9+par+l'IA+et+le+web+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<a href="https://github.com/Oukhmou-eng"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=C4B5FD&center=true&vCenter=true&width=640&lines=React+%C2%B7+NestJS+%C2%B7+Angular+%C2%B7+PHP+%C2%B7+MySQL;Je+transforme+des+id%C3%A9es+en+applications+web+%F0%9F%9A%80;Passionn%C3%A9+par+l'IA+et+le+d%C3%A9veloppement+web" alt="Typing SVG" /></a>
+
+<br/>
+
+![Profile views](https://komarev.com/ghpvc/?username=Oukhmou-eng&color=8b5cf6&style=for-the-badge&label=VISITES)
+![Followers](https://img.shields.io/github/followers/Oukhmou-eng?style=for-the-badge&color=ec4899&logo=github)
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 À propos
+## ✨ À propos de moi
 
-- 🎓 Élève ingénieur en **Génie Logiciel** (ILISI)
-- 💻 **Développeur Full-Stack** : React, NestJS, Angular, PHP, MySQL
-- 🤖 Passionné par **l'IA et le web** (projet AIFINDER)
-- 🐳 Je pratique **Docker et la virtualisation**
-- ⚙️ J'aime aussi le bas niveau : **structures de données et compilation** en C / C++
+<table>
+<tr>
+<td width="60%" valign="top">
 
-## 🛠️ Compétences
+```text
+👨‍🎓  Élève ingénieur en Génie Logiciel (ILISI)
+💻  Développeur Full-Stack
+🤖  Passionné par l'IA et le web
+🐳  Docker et virtualisation
+⚙️  Structures de données et compilation (C / C++)
+🎯  Objectif : concevoir des applications fiables et élégantes
+```
+
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oukhmou-eng&layout=donut-vertical&theme=radical&hide_border=true&bg_color=0f1020&langs_count=6" width="95%" />
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🧰 Compétences
 
 <div align="center">
 
-**Front-end**
+### 🎨 Front-end
+<img src="https://skillicons.dev/icons?i=react,angular,ts,js,html,css,vite&theme=dark" /><br/>
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
+![Lucide](https://img.shields.io/badge/Lucide-F56565?style=flat-square&logo=lucide&logoColor=white)
+![Socket.IO client](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### ⚙️ Back-end et bases de données
+<img src="https://skillicons.dev/icons?i=nestjs,nodejs,express,php,mysql&theme=dark" /><br/>
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Passport](https://img.shields.io/badge/Passport.js-34E27A?style=flat-square&logo=passport&logoColor=black)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-6D28D9?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white)
 
-**Back-end et bases de données**
+### 🧱 Langages système
+<img src="https://skillicons.dev/icons?i=c,cpp,gtk&theme=dark" /><br/>
+![Compilation](https://img.shields.io/badge/Compilation-analyse_lexicale_et_syntaxique-444?style=flat-square)
+![Structures de données](https://img.shields.io/badge/Structures_de_données-hachage,_arbres,_tas-444?style=flat-square)
 
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Langages système et outils**
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+### 🐳 DevOps, tests et outils
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode,powershell,jest,eslint&theme=dark" /><br/>
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)
+![JSON Server](https://img.shields.io/badge/JSON_Server-000000?style=flat-square)
+![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
 
 </div>
 
-## 📌 Projets
+<br/>
 
-| Projet | Description | Technologies |
-|---|---|---|
-| 🤖 **[AIFINDER](https://github.com/Oukhmou-eng/AIFINDER)** | Rechercher, comparer et explorer des centaines d'outils d'IA selon les besoins, les domaines et les fonctionnalités | JavaScript |
-| 📋 **[TaskFlow](https://github.com/Oukhmou-eng/Project_Angular_TaskFlow)** | Application web moderne de gestion de projet inspirée du modèle Kanban | Angular, TypeScript |
-| 🛒 **[Track-Sales](https://github.com/Oukhmou-eng/Track-Sales)** | Application de gestion de magasin : organisation et suivi des activités commerciales | Full-Stack |
-| 💳 **[E-Wallet](https://github.com/Oukhmou-eng/E-Wallet_React)** | Portefeuille électronique : recharge du solde avec Promises et async/await, puis version React | JavaScript, React |
-| 🎵 **[Top Songs](https://github.com/Oukhmou-eng/provider_2_Top_10song)** | Top 10 des chansons d'iTunes, Deezer et Audius, avec une interface `MusicProvider` et une Factory | Hono, TypeScript, Docker |
-| 🐳 **[TPs-Docker](https://github.com/Oukhmou-eng/TPs-Docker)** | Travaux pratiques de virtualisation et de conteneurs | Docker |
-| 📇 **[Gestion de contacts](https://github.com/Oukhmou-eng/tp2-gestions-de-contacts-angulaire)** | Gestion de contacts en Angular | Angular, TypeScript |
-| 🧮 **[Compilateur MICRO](https://github.com/Oukhmou-eng/compliateur-Langage-MICRO-)** | Analyse lexicale et syntaxique pour le langage « MICRO » | C |
-| 🌳 **[Structures de données](https://github.com/Oukhmou-eng/Hachage-)** | Table de hachage (chaînage séparé), arbre, tas max, file de priorité, pile générique | C, C++ |
-
-## 📊 Statistiques GitHub
+## 📈 Activité GitHub
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Oukhmou-eng&show_icons=true&theme=radical&hide_border=true&bg_color=0f1020" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oukhmou-eng&layout=compact&theme=radical&hide_border=true&bg_color=0f1020" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Oukhmou-eng&show_icons=true&theme=radical&hide_border=true&bg_color=0f1020&rank_icon=github" />
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Oukhmou-eng&theme=radical&hide_border=true&background=0f1020" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Oukhmou-eng&theme=radical&hide_border=true&background=0f1020" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Oukhmou-eng&bg_color=0f1020&color=c4b5fd&line=8b5cf6&point=ec4899&area=true&hide_border=true" width="100%" />
 
 </div>
 
-## 📫 Me contacter
+<br/>
+
+## 📫 Restons en contact
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Oukhmou--eng-181717?style=for-the-badge&logo=github)](https://github.com/Oukhmou-eng)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f1020,50:4c1d95,100:be185d&height=120&section=footer" width="100%" />
 
 </div>
